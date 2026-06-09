@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>RAFIQ JITSI</title>
+    <script src="https://meet.jit.si/external_api.js"></script>
+    <style>
+        html,body,#meet{
+            margin:0;
+            padding:0;
+            width:100%;
+            height:100%;
+            background:black;
+            overflow:hidden;
+        }
+    </style>
+</head>
+<body>
+<div id="meet"></div>
+
+<script>
+    function getRoomName() {
+        return "__ROOM_NAME__" || "rafiq-default-room";
+    }
+
+    function getDisplayName() {
+        return "__DISPLAY_NAME__" || "Rafiq User";
+    }
+
+    const domain = "meet.jit.si";
+    const options = {
+        roomName: getRoomName(),
+        parentNode: document.querySelector('#meet'),
+        width: "100%",
+        height: "100%",
+        userInfo: {
+            displayName: getDisplayName()
+        },
+        configOverwrite: {
+            prejoinPageEnabled: false,
+            startWithAudioMuted: false,
+            startWithVideoMuted: false,
+            disableDeepLinking: true,
+            requireDisplayName: false,
+            enableWelcomePage: false
+        },
+        interfaceConfigOverwrite: {
+            SHOW_JITSI_WATERMARK: false,
+            SHOW_WATERMARK_FOR_GUESTS: false,
+            DISABLE_JOIN_LEAVE_NOTIFICATIONS: true,
+            TOOLBAR_BUTTONS: [
+                'microphone',
+                'camera',
+                'hangup',
+                'chat',
+                'tileview',
+                'fullscreen'
+            ]
+        }
+    };
+
+    const api = new JitsiMeetExternalAPI(domain, options);
+</script>
+</body>
+</html>

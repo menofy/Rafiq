@@ -1,0 +1,15 @@
+{
+  "name": "rafiq_app",
+  "version": "1.0.0",
+  "description": "Hello Created By Abdalluh Essam 🇪🇬🇪🇬🇪 abdallhesam100@gmail.com",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

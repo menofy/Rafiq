@@ -1,0 +1,87 @@
+name: rafiq_app
+description: A new Flutter project with Clean Architecture by Abdalluh Essam
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc:
+  dio: ^5.9.2
+  shared_preferences:
+  easy_localization:
+  intl:
+  equatable:
+  get_it:
+  cached_network_image:
+  flutter_screenutil:
+  flutter_animate:
+  freezed_annotation:
+  json_annotation:
+  flutter_native_splash:
+  animate_do:
+  lottie:
+  google_fonts:
+  flutter_launcher_icons:
+  animator:
+  dartz:
+  flutter_svg:
+  cupertino_icons:
+  image_picker:
+  signalr_netcore: ^1.4.4
+  connectivity_plus: ^6.1.4
+  file_picker: 10.3.8
+  url_launcher: ^6.3.2
+  video_player: ^2.11.1
+  webview_flutter: ^4.13.1
+  webview_flutter_android: ^4.12.0
+  crypto: ^3.0.3
+  permission_handler: ^12.0.1
+  chewie: ^1.13.1
+  zego_uikit_prebuilt_call: ^4.23.1
+  zego_uikit_signaling_plugin: ^2.8.21
+  share_plus: ^12.0.2
+  path_provider: ^2.1.5
+  google_sign_in: ^7.2.0
+  flutter_local_notifications: ^19.0.0
+  timezone: ^0.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner:
+  freezed:
+  json_serializable:
+  bloc_test:
+  mockito:
+  flutter_lints:
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/Logo.png
+  adaptive_icon_background: '#169B9D'
+  adaptive_icon_foreground: assets/images/Logo.png
+  min_sdk_android: 21
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/lottie/
+    - assets/lang/
+    - assets/jitsi/
+
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Regular.ttf
+        - asset: assets/fonts/Tajawal-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Tajawal-Bold.ttf
+          weight: 700
